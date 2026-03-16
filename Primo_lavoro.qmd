@@ -1,0 +1,14 @@
+---
+title: "primo lavoro su quarto"
+author: "Eleonora"
+format: html
+editor: source
+execute: 
+  echo: false
+---
+  
+#inizio del primo lavoro 
+```{r}
+
+rm(list=ls())
+
