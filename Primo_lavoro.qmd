@@ -5,6 +5,7 @@ format: html
 editor: source
 execute: 
   echo: false
+embed-resources: true
   warning: false
   message: false
 bibliography: bibliography.bib
