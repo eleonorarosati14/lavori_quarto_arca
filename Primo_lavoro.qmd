@@ -5,11 +5,11 @@ format: html
 editor: source
 execute: 
   echo: false
-embed-resources: true
   warning: false
   message: false
 bibliography: bibliography.bib
 csl: apa.csl
+embed-resources: true
 ---
 # Matematica & Ansia 
 ![](fotomath.jpg){.absolute bottom=0 right=50 width="300" height="300"}
