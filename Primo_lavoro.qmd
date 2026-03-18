@@ -1,14 +1,169 @@
 ---
-title: "primo lavoro su quarto"
+title: "Primo lavoro su Quarto"
 author: "Eleonora"
 format: html
 editor: source
 execute: 
   echo: false
+  warning: false
+  message: false
+bibliography: bibliography.bib
+csl: apa.csl
 ---
-  
-#inizio del primo lavoro 
+# Matematica & Ansia 
+![](fotomath.jpg){.absolute bottom=0 right=50 width="300" height="300"}
+
 ```{r}
 
 rm(list=ls())
+
+
+library(readxl)
+Sara_dataset <- read_xls("Sara_dataset.xls")
+
+
+```
+# Statistica descrittiva
+
+Andiamo innnanzitutto a descrivere i dati emersi. 
+
+```{r}
+#| results: hide
+dim(Sara_dataset)
+
+summary(Sara_dataset)
+
+table(Sara_dataset$gender)
+table(Sara_dataset$major)
+table(Sara_dataset$gender, Sara_dataset$cond)
+
+```
+il campione è composto da 57 femmine e 43 maschi. I partecipanti appartengono a 5 facoltà diverse: 29 psicologia, 25 medicina, 21 biologia, 15 sociologia, 10 economia. 
+I partecipanti sono stati suddivisi in 4 condizioni sperimentali sulla base della difficoltà dei test somministrati. 
+
+## Differenze di genere
+
+#### Test sul timore per la matematica
+
+```{r}
+round(aggregate(phobia ~ gender, data = Sara_dataset, FUN = mean), 2)
+
+```
+I punteggi al test che indaga il timore verso la matematica evidenziano una differenza tra i generi, nello specifico le femmine riportano una media del punteggio pari a 3.60 e i maschi una media pari a 2.93. Quindi è possibile osservare come le femmine si sentano in media più intimorite nei confronti della matematica rispetto ai compagni maschi. 
+
+#### Frequenza ai corsi di matematica 
+```{r}
+round(aggregate(prevmath ~ gender, data = Sara_dataset, FUN = mean), 2)
+```
+Si riscontra che le femmine partecipano in media ad un numero inferiore di corsi rispetto ai maschi. In particolare: le femmine hanno una media di corsi frequentati pari a 1.25, i maschi 1.56
+
+#### Pretest di matematica 
+```{r}
+round(aggregate(mathquiz ~ gender, data = Sara_dataset, FUN = mean), 2)
+```
+é stato somministrato un pretest di matematica. I punteggi a questo pretest rilevano delle differenze di genere nei termini per cui le femmine riportano in media un punteggio pari a 29.94, mentre i maschi riportano punteggi con media pari a 28.00
+
+#### Test di statistica 
+```{r}
+round(aggregate(statquiz ~ gender, data = Sara_dataset, FUN = mean), 2)
+```
+I punteggi al test di statistica non rilevano grandi differenze di genere, la media dei punteggi femminili equivale a 6.81 mentre quella dei punteggi maschili equivale a 6.93
+
+#### Battito cardiaco 
+```{r}
+#| results: hide
+round(aggregate(hr_base ~ gender, data = Sara_dataset, FUN = mean), 2)
+round(aggregate(hr_pre ~ gender, data = Sara_dataset, FUN = mean), 2)
+round(aggregate(hr_post ~ gender, data = Sara_dataset, FUN = mean), 2)
+```
+:::: {.columns}
+
+::: {.column width="50%"}
+battito cardiaco femminile
+
+
+condizione base: 73.28 
+
+condizione pre: 74.68
+
+condizione post: 73.46
+:::
+
+::: {.column width="50%"}
+battito cardiaco maschile
+
+
+condizione base: 70.93
+
+condizione pre: 72.74
+
+condizione post: 71.93
+:::
+
+::::
+
+
+è possibile osservare che in media il battito cardiaco aumenta, prima di fare il test, sia nei maschi che nelle femmine. 
+
+#### Test sull'ansia 
+
+```{r}
+#| results: hide
+round(aggregate(anx_base ~ gender, data = Sara_dataset, FUN = mean), 2)
+round(aggregate(anx_pre ~ gender, data = Sara_dataset, FUN = mean), 2)
+round(aggregate(anx_post ~ gender, data = Sara_dataset, FUN = mean), 2)
+```
+è stato somministrato un test che rileva i livelli di ansia dei partecipanti, sia in condizioni normali che pre e post test. 
+
+:::: {.columns}
+
+::: {.column width="50%"}
+punteggio medio femminile 
+
+
+base: 19.23
+
+pre: 20.56
+
+post: 20.88
+
+:::
+
+::: {.column width="50%"}
+punteggio medio maschile 
+
+
+base: 17.37
+
+pre: 18.28
+
+post: 17.44
+
+:::
+
+::::
+
+
+
+Si evidenzia come sia le femmine che i maschi riportano punteggi maggiori al test di ansia nella condizione pre-test. Tuttavia, è possibile osservare anche come i maschi riportano punteggi mediamente sempre inferiori rispetto alle femmine, in tutte e tre le condizioni considerate. 
+
+# Analizziamo nello specifico due variabili 
+
+Andiamo a considerare nello specifico il punteggio al pretest di matematica nelle varie facoltà. 
+
+Innanzitutto è possibile rilevare delle differenze nel punteggio medio. In particolare: 
+```{r}
+round(aggregate(mathquiz ~ major, data = Sara_dataset, FUN = mean), 2)
+
+```
+Andando ad attenzionare la variabilità per ogni facoltà si rilevano delle differenze. La tabellina sottostante evidenzia la deviazione standard per ogni facoltà, mentre il boxplot permette di visualizzare graficamente le differenze nella variabilità. In particolare, le facoltà di <span style="color:green;">medicina</span> e <span style="color:pink;">biologia</span> sono caratterizzate da maggiore variabilità nei punteggi. La facoltà di <span style="color:yellow;">economia</span> è quella caratterizzata da minore variabilità con un punteggio medio di 35.38
+```{r}
+round(aggregate(mathquiz ~ major, data = Sara_dataset, FUN = sd), 2)
+```
+```{r}
+boxplot(mathquiz ~ as.factor(major), data = Sara_dataset, col = c("red", "blue", "green", "pink", "yellow"), xlab = "major", ylab = "mathquiz")
+```
+
+@cuijpers2013meta
+
 

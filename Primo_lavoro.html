@@ -8,7 +8,7 @@
 
 <meta name="author" content="Eleonora">
 
-<title>primo lavoro su quarto</title>
+<title>Primo lavoro su Quarto</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -21,7 +21,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="Primo_lavoro_files/libs/clipboard/clipboard.min.js"></script>
@@ -48,7 +68,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">primo lavoro su quarto</h1>
+<h1 class="title">Primo lavoro su Quarto</h1>
 </div>
 
 
@@ -71,10 +91,140 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>#inizio del primo lavoro</p>
-<p>rm(list=ls())</p>
+<section id="matematica-ansia" class="level1">
+<h1>Matematica &amp; Ansia</h1>
+<p><img src="fotomath.jpg" class="absolute" data-bottom="0" data-right="50" width="300" height="300"></p>
+</section>
+<section id="statistica-descrittiva" class="level1">
+<h1>Statistica descrittiva</h1>
+<p>Andiamo innnanzitutto a descrivere i dati emersi.</p>
+<p>il campione è composto da 57 femmine e 43 maschi. I partecipanti appartengono a 5 facoltà diverse: 29 psicologia, 25 medicina, 21 biologia, 15 sociologia, 10 economia. I partecipanti sono stati suddivisi in 4 condizioni sperimentali sulla base della difficoltà dei test somministrati.</p>
+<section id="differenze-di-genere" class="level2">
+<h2 class="anchored" data-anchor-id="differenze-di-genere">Differenze di genere</h2>
+<section id="test-sul-timore-per-la-matematica" class="level4">
+<h4 class="anchored" data-anchor-id="test-sul-timore-per-la-matematica">Test sul timore per la matematica</h4>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>  gender phobia
+1      1   3.60
+2      2   2.93</code></pre>
+</div>
+</div>
+<p>I punteggi al test che indaga il timore verso la matematica evidenziano una differenza tra i generi, nello specifico le femmine riportano una media del punteggio pari a 3.60 e i maschi una media pari a 2.93. Quindi è possibile osservare come le femmine si sentano in media più intimorite nei confronti della matematica rispetto ai compagni maschi.</p>
+</section>
+<section id="frequenza-ai-corsi-di-matematica" class="level4">
+<h4 class="anchored" data-anchor-id="frequenza-ai-corsi-di-matematica">Frequenza ai corsi di matematica</h4>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>  gender prevmath
+1      1     1.25
+2      2     1.56</code></pre>
+</div>
+</div>
+<p>Si riscontra che le femmine partecipano in media ad un numero inferiore di corsi rispetto ai maschi. In particolare: le femmine hanno una media di corsi frequentati pari a 1.25, i maschi 1.56</p>
+</section>
+<section id="pretest-di-matematica" class="level4">
+<h4 class="anchored" data-anchor-id="pretest-di-matematica">Pretest di matematica</h4>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>  gender mathquiz
+1      1    29.94
+2      2    28.00</code></pre>
+</div>
+</div>
+<p>é stato somministrato un pretest di matematica. I punteggi a questo pretest rilevano delle differenze di genere nei termini per cui le femmine riportano in media un punteggio pari a 29.94, mentre i maschi riportano punteggi con media pari a 28.00</p>
+</section>
+<section id="test-di-statistica" class="level4">
+<h4 class="anchored" data-anchor-id="test-di-statistica">Test di statistica</h4>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>  gender statquiz
+1      1     6.81
+2      2     6.93</code></pre>
+</div>
+</div>
+<p>I punteggi al test di statistica non rilevano grandi differenze di genere, la media dei punteggi femminili equivale a 6.81 mentre quella dei punteggi maschili equivale a 6.93</p>
+</section>
+<section id="battito-cardiaco" class="level4">
+<h4 class="anchored" data-anchor-id="battito-cardiaco">Battito cardiaco</h4>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p>battito cardiaco femminile</p>
+<p>condizione base: 73.28</p>
+<p>condizione pre: 74.68</p>
+<p>condizione post: 73.46</p>
+</div><div class="column" style="width:50%;">
+<p>battito cardiaco maschile</p>
+<p>condizione base: 70.93</p>
+<p>condizione pre: 72.74</p>
+<p>condizione post: 71.93</p>
+</div>
+</div>
+<p>è possibile osservare che in media il battito cardiaco aumenta, prima di fare il test, sia nei maschi che nelle femmine.</p>
+</section>
+<section id="test-sullansia" class="level4">
+<h4 class="anchored" data-anchor-id="test-sullansia">Test sull’ansia</h4>
+<p>è stato somministrato un test che rileva i livelli di ansia dei partecipanti, sia in condizioni normali che pre e post test.</p>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p>punteggio medio femminile</p>
+<p>base: 19.23</p>
+<p>pre: 20.56</p>
+<p>post: 20.88</p>
+</div><div class="column" style="width:50%;">
+<p>punteggio medio maschile</p>
+<p>base: 17.37</p>
+<p>pre: 18.28</p>
+<p>post: 17.44</p>
+</div>
+</div>
+<p>Si evidenzia come sia le femmine che i maschi riportano punteggi maggiori al test di ansia nella condizione pre-test. Tuttavia, è possibile osservare anche come i maschi riportano punteggi mediamente sempre inferiori rispetto alle femmine, in tutte e tre le condizioni considerate.</p>
+</section>
+</section>
+</section>
+<section id="analizziamo-nello-specifico-due-variabili" class="level1">
+<h1>Analizziamo nello specifico due variabili</h1>
+<p>Andiamo a considerare nello specifico il punteggio al pretest di matematica nelle varie facoltà.</p>
+<p>Innanzitutto è possibile rilevare delle differenze nel punteggio medio. In particolare:</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>  major mathquiz
+1     1    29.60
+2     2    31.05
+3     3    24.21
+4     4    28.00
+5     5    35.38</code></pre>
+</div>
+</div>
+<p>Andando ad attenzionare la variabilità per ogni facoltà si rilevano delle differenze. La tabellina sottostante evidenzia la deviazione standard per ogni facoltà, mentre il boxplot permette di visualizzare graficamente le differenze nella variabilità. In particolare, le facoltà di <span style="color:green;">medicina</span> e <span style="color:pink;">biologia</span> sono caratterizzate da maggiore variabilità nei punteggi. La facoltà di <span style="color:yellow;">economia</span> è quella caratterizzata da minore variabilità con un punteggio medio di 35.38</p>
+<div class="cell">
+<div class="cell-output cell-output-stdout">
+<pre><code>  major mathquiz
+1     1     8.94
+2     2     8.18
+3     3    10.40
+4     4    10.44
+5     5     6.30</code></pre>
+</div>
+</div>
+<div class="cell">
+<div class="cell-output-display">
+<div>
+<figure class="figure">
+<p><img src="Primo_lavoro_files/figure-html/unnamed-chunk-11-1.png" class="img-fluid figure-img" width="672"></p>
+</figure>
+</div>
+</div>
+</div>
+<p><span class="citation" data-cites="cuijpers2013meta">Cuijpers et al. (<a href="#ref-cuijpers2013meta" role="doc-biblioref">2013</a>)</span></p>
 
-</main>
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" data-line-spacing="2" role="list">
+<div id="ref-cuijpers2013meta" class="csl-entry" role="listitem">
+Cuijpers, P., Berking, M., Andersson, G., Quigley, L., Kleiboer, A., &amp; Dobson, K. S. (2013). A meta-analysis of cognitive-behavioural therapy for adult depression, alone and in comparison with other treatments. <em>The Canadian Journal of Psychiatry</em>, <em>58</em>(7), 376–385.
+</div>
+</div></section></div></main>
 <!-- /main column -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
