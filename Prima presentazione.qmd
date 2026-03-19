@@ -1,0 +1,320 @@
+---
+title: "E voi cosa vorreste ad un buffet di compleanno homemade?"
+author: "Eleonora Rosati"
+format: revealjs
+bibliography: bibliography.bib
+csl: apa.csl
+theme: moon
+footer: " consiglio di non rifare a casa"
+toc: false
+toc-title: Titolo
+embed-resources: true
+slide-number: c/t
+---
+
+<style>
+/* Definiamo l'animazione del battito */
+@keyframes pulse-title {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+/* Applichiamo l'animazione solo al titolo della title-slide */
+.title {
+  animation: pulse-title 1s infinite ease-in-out;
+  color: #ff5733; /* Opzionale: cambia colore al titolo */
+  display: inline-block;
+}
+</style>
+
+```{r}
+rm(list=ls())
+```
+
+```{r}
+library(magick)
+```
+# [Vi faccio vedere cosa ci sarà al mio🎉✨🎊🥳🎂🎁]{style="font-size: 0.9em;"}{transition="convex"}
+
+. . . 
+
+forse...
+
+. . .
+
+chi lo sa...
+
+. . .
+
+capacità permettendo...
+
+## Ma prima una specifica...{transition="concave"}
+
+. . . 
+
+non posso fare tutto da sola!! 
+
+. . . 
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+\
+
+\
+
+\
+
+^[Clicca qui per consigli di cucina by Agata👩🏻‍🍳]mi aiuterà Agata :)) 
+
+:::
+
+::: {.column width="50%"}
+
+![](agata.jpeg){.absolute bottom=0 right=15 width="500" height="500"}
+
+:::
+
+::::
+
+
+
+
+## Abbiamo scelto di seguire uno stile finger food...{transition="fade"}
+
+. . . 
+
+::: {style="text-align: center;"}
+Ce la faremo in 2 giorniii ???
+::: 
+
+. . . 
+
+:::: {.columns}
+
+::: {.column width="50%"}
+
+su le mani chi dice SI !!! 
+![](pos.png)
+
+
+:::
+
+::: {.column width="50%"}
+
+su le mani chi dice NO !!! :(
+![](neg.png)
+
+
+:::
+
+::::
+
+# [LET'S START!]{style="font-size: 3em;"}{transition="zoom"}
+
+## {transition="concave"}
+::: {.columns}
+
+::: {.column width="33%" .fragment}
+salsine...
+![](guacamole.jpg){width="80%" height="150px"}
+<br>
+![](salsinapiselli.jpg){width="80%" height="150px"}
+<br>
+![](hummus.jpg){width="80%" height="150px"}
+
+:::
+
+::: {.column width="34%" .fragment}
+in cui intingere...
+![](focaccine.jpg){width="80%" height="150px"}
+<br>
+![](bastonciniolive.jpg){width="80%" height="150px"}
+<br>
+![](carotefinocchi.jpg){width="80%" height="150px"}
+:::
+
+::: {.column width="33%" .fragment}
+[classici intramontabili]{style="font-size: 0.7em;"}
+![](falafel.jpg){width="80%" height="150px"}
+<br>
+![](suppli.jpg){width="80%" height="150px"}
+<br>
+![](ciambellasalata.jpg){width="80%" height="150px"}
+:::
+
+:::
+
+## manca qualcosa???{transition="convex"} 
+
+. . . 
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+\
+
+\
+
+\
+
+[siamo pur sempre in Veneto !!]{style="font-size: 0.8em;"}
+:::
+
+::: {.column width="50%"}
+
+![](cartinaveneto.jpg)
+
+:::
+
+:::
+
+## {background-color="white" transition="fade"}
+
+::: {style="text-align: center; color: green; font-weight: bold"}
+baccalà mantecato 
+:::
+![](baccala.jpg){style="display: block; margin: 0 auto;"}
+
+# e per i vegani?? non ci hai pensato?!{transition="slide"} 
+
+. . . 
+
+NIENTE PAURA💪🏻💪🏻💪🏻
+
+## {transition="zoom"}
+::: {style="text-align: center; color: blue; font-weight: bold"}
+LE MIE MUSE ISPIRATRICI 🫂 
+:::
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+ ![](ilariabusato.jpg)
+ 
+:::
+
+::: {.column width="50%"}
+
+![](cucinabotanica.jpg) 
+
+:::
+
+:::
+
+## {transition="zoom"}
+
+::: {style="text-align: center"}
+polpettone veg  
+:::
+
+![](polpettone.jpeg){style="max-height: 500px; width: auto; display: block; margin: 0 auto;"}
+
+## {transition="zoom"}
+
+montanare (non so cosa siano ma sembrano buone) veg
+![](montanare.jpeg){style="max-height: 500px; width: auto; display: block; margin: 0 auto;"}
+
+
+## ora la parte migliore per meeeee {background-color="pink" .unlisted auto-animate="true"}
+
+. . . 
+
+[DOLCIIIIIII]{style="font-size: 2em;"}
+
+## ora la parte migliore per meeeee {background-color="pink" .unlisted auto-animate="true"} 
+
+\
+
+[DOLCI A VOLONTÀÀÀÀÀÀ]{style="font-size: 2em;"}
+
+
+\
+
+[DOLCIIIIIII]{style="font-size: 2em;"}
+
+
+## { .unlisted auto-animate="true"}
+
+<style>
+@keyframes pulsazione {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.pulsante {
+  animation: pulsazione 2s infinite ease-in-out;
+  transform-origin: center; 
+}
+</style>
+
+![](pallinecocco.jpg){.absolute .fragment .fade-right .pulsante top="20" left="20" width="260px"}
+
+![](crostatinefrutta.jpg){.absolute .fragment .fade-left .pulsante top="20" right="20" width="260px"}
+![](dolcebicchierino.jpg){.absolute .fragment .fade-down .pulsante top="10" left="380" width="260px"}
+
+![](brownies.jpg){.absolute .fragment .fade-up .pulsante bottom="20" left="20" width="260px"}
+
+![](muffin.jpg){.absolute .fragment .fade-up .pulsante bottom="20" right="20" width="260px"}
+![](crostatinemarmellata.jpg){.absolute .fragment .fade-up .pulsante bottom="10" left="380" width="260px"}
+
+![](tartufini.png){.absolute .fragment .zoom-in .pulsante top="50%" left="50%" style="transform: translate(-50%, -50%); z-index: 10;" width="350px"}
+
+## ma visto che chi non beve si strozza... {auto-animate="true"}
+
+. . . 
+
+BEVANDEEEEE
+
+. . . 
+
+```{r}
+#| echo: false
+bevande <- c("coca cola (rigorosamente zero)", "spremuta d'arancia (proveremo a farla in casa)", "acqua a volontà", "spritzzzzz"," vinello immancabile") 
+
+```
+
+```{.r code-line-numbers="1|2"}
+bevande[1]
+bevande[2]
+```
+
+
+## ma visto che chi non beve si strozza... {auto-animate="true"}
+
+
+BEVANDEEEEE
+
+
+
+```{r}
+#| echo: false
+bevande <- c("coca cola (rigorosamente zero)", "spremuta d'arancia (proveremo a farla in casa)", "acqua a volontà", "spritzzzzz"," vinello immancabile") 
+
+```
+
+```{.r code-line-numbers="3|4|5"}
+bevande[1]
+bevande[2]
+bevande[3]
+bevande[4]
+bevande[5]
+```
+
+. . .
+
+```{r}
+bevande <- c("coca cola (rigorosamente zero)", "spremuta d'arancia (proveremo a farla in casa)", "acqua a volontà", "spritzzzzz"," vinello immancabile")
+bevande[1]
+bevande[2]
+bevande[3]
+bevande[4]
+bevande[5]
+```
+
+## ✨THE END✨ {data-transition="zoom" style="display: flex; justify-content: center; align-items: center; height: 100%; color: #f984ad; font-size: 3em; font-weight: bold; margin: 0;"}
