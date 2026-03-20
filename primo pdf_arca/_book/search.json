@@ -1,0 +1,32 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Il mio primo PDF",
+    "section": "",
+    "text": "1 introduzione",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>introduzione</span>"
+    ]
+  },
+  {
+    "objectID": "capitolo_2/capitolo_2.html",
+    "href": "capitolo_2/capitolo_2.html",
+    "title": "CAPITOLO 2",
+    "section": "",
+    "text": "kabjksadh",
+    "crumbs": [
+      "CAPITOLO 2"
+    ]
+  },
+  {
+    "objectID": "summary.html",
+    "href": "summary.html",
+    "title": "3  Summary",
+    "section": "",
+    "text": "In summary, this book has no content whatsoever.\n\n1 + 1\n\n[1] 2",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Summary</span>"
+    ]
+  }
+]

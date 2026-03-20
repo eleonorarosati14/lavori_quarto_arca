@@ -1,0 +1,27 @@
+project:
+  type: book
+
+book:
+  title: "Il mio primo PDF"
+  author: "Eleonora Rosati"
+  date: "20/03/2026"
+  chapters:
+    - index.qmd
+    - capitolo_1/capitolo_1.qmd
+    - capitolo_2/capitolo_2.qmd
+    - summary.qmd
+    - references.qmd
+
+bibliography: references.bib
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+    
+
+
+
